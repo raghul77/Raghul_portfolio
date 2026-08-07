@@ -57,7 +57,7 @@ export default function Contact() {
               {/* Direct Info Items */}
               <div className="space-y-4 pt-2">
                 <a
-                  href="mailto:raghul77@gmail.com"
+                  href="mailto:raghul1472005@gmail.com"
                   className="p-4 rounded-xl bg-[#111827] border border-white/10 hover:border-[#00D9FF]/50 flex items-center gap-4 group transition-all"
                 >
                   <div className="p-3 rounded-lg bg-[#080A12] text-[#00D9FF] group-hover:scale-110 transition-transform">
@@ -66,7 +66,7 @@ export default function Contact() {
                   <div>
                     <span className="font-mono text-xs text-[#9CA3AF] block">EMAIL</span>
                     <span className="font-heading font-semibold text-sm text-[#F5F7FA] group-hover:text-[#00D9FF] transition-colors">
-                      raghul77@gmail.com
+                      raghul1472005@gmail.com
                     </span>
                   </div>
                 </a>
@@ -78,7 +78,7 @@ export default function Contact() {
                   <div>
                     <span className="font-mono text-xs text-[#9CA3AF] block">PHONE</span>
                     <span className="font-heading font-semibold text-sm text-[#F5F7FA]">
-                      +91 95934 44770
+                      +91 9659344477
                     </span>
                   </div>
                 </div>
